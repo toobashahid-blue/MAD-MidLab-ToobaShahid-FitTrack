@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string name="tab_calculator">Calculator</string>
+    <string name="tab_tips">Tips</string>
+    <string name="tab_about">About</string>
+
+    <!-- Placeholder texts for Day 1 -->
+    <string name="title_calculator_screen">Calculator Screen</string>
+    <string name="title_tips_screen">Tips Screen</string>
+    <string name="title_about_screen">About Screen</string>
+</resources>

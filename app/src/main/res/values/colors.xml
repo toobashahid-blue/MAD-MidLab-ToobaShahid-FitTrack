@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main Theme -->
+    <color name="primary_blue">#5B73E8</color>
+    <color name="primary_blue_dark">#4358C4</color>
+    <color name="accent_coral">#FF6B6B</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_screen">#F7F8FC</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="chip_bg">#EEF1FD</color>
+
+    <!-- Text -->
+    <color name="text_dark">#1E2235</color>
+    <color name="text_muted">#7A809B</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- BMI Result Categories -->
+    <color name="bmi_underweight">#3B82F6</color>
+    <color name="bmi_normal">#10B981</color>
+    <color name="bmi_overweight">#F59E0B</color>
+    <color name="bmi_obese">#EF4444</color>
+</resources>
