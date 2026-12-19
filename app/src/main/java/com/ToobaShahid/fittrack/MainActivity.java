@@ -7,6 +7,9 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 public class MainActivity extends AppCompatActivity {
 
+    // Last calculated BMI category store karne ke liye
+    public static String lastCategory = "None";
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -22,16 +25,18 @@ public class MainActivity extends AppCompatActivity {
         if (savedInstanceState == null) {
             bottomNav.setSelectedItemId(R.id.nav_calculator);
         }
+
+        // Agar ResultActivity se "Health Tips" par click karke aaye hain to Tips tab kholein
+        if (getIntent().getBooleanExtra("open_tips", false)) {
+            bottomNav.setSelectedItemId(R.id.nav_tips);
+        }
     }
 
-    /**
-     * Replaces the fragment container with the selected tab's fragment.
-     */
     private void switchFragment(int menuId) {
         Fragment selected = null;
 
         if (menuId == R.id.nav_calculator) {
-            selected = new com.ToobaShahid.fittrack.CalculatorFragment();
+            selected = new CalculatorFragment();
         } else if (menuId == R.id.nav_tips) {
             selected = new TipsFragment();
         } else if (menuId == R.id.nav_about) {

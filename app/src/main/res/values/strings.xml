@@ -38,4 +38,13 @@
     <string name="btn_health_tips">Health Tips</string>
     <string name="btn_share_result">Share Result</string>
     <string name="btn_recalculate">Recalculate</string>
+
+    <!-- Tips & About -->
+    <string name="tips_header">Health Tips for %1$s</string>
+    <string name="tips_no_result">Calculate your BMI first on the Calculator tab to see personalised tips.</string>
+    <string name="about_title">About FitTrack</string>
+    <string name="about_purpose">FitTrack helps you calculate your Body Mass Index (BMI), track daily water intake, and receive simple health tips based on your BMI category.</string>
+    <string name="about_disclaimer">Disclaimer: This app is for educational purposes only and is not a medical diagnosis. Consult a doctor for medical advice.</string>
+    <string name="btn_who">Open WHO BMI Page</string>
+    <string name="btn_emergency">Call 1122 (Emergency)</string>
 </resources>

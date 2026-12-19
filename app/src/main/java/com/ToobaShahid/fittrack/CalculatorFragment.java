@@ -132,6 +132,7 @@ public class CalculatorFragment extends Fragment {
             category = "Obese";
             colorRes = R.color.bmi_obese;
         }
+        MainActivity.lastCategory = category;
 
         // Healthy weight range = 18.5 * h^2 to 24.9 * h^2
         double minHealthy = Math.round(18.5 * heightM * heightM * 10.0) / 10.0;

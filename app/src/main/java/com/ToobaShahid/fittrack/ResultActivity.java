@@ -50,6 +50,7 @@ public class ResultActivity extends AppCompatActivity {
         });
 
         btnTips.setOnClickListener(v -> {
+            MainActivity.lastCategory = getIntent().getStringExtra("category");
             // Go back to MainActivity and select Tips tab
             Intent intent = new Intent(ResultActivity.this, MainActivity.class);
             intent.putExtra("open_tips", true);

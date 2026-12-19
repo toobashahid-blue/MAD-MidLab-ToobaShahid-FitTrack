@@ -5,4 +5,32 @@
         <item>Moderate</item>
         <item>High</item>
     </string-array>
+
+    <string-array name="tips_underweight">
+        <item>Eat calorie-dense healthy foods like nuts, avocados, and whole grains.</item>
+        <item>Add protein-rich snacks between meals.</item>
+        <item>Do light strength training to build muscle mass.</item>
+        <item>Consult a doctor if you lose weight unintentionally.</item>
+    </string-array>
+
+    <string-array name="tips_normal">
+        <item>Maintain a balanced diet with fruits and vegetables.</item>
+        <item>Stay active with at least 30 minutes of exercise daily.</item>
+        <item>Drink plenty of water throughout the day.</item>
+        <item>Get 7–8 hours of quality sleep every night.</item>
+    </string-array>
+
+    <string-array name="tips_overweight">
+        <item>Reduce sugary drinks and processed snacks.</item>
+        <item>Walk briskly for 30–45 minutes daily.</item>
+        <item>Fill half your plate with vegetables and fiber.</item>
+        <item>Track your meals to stay mindful of portions.</item>
+    </string-array>
+
+    <string-array name="tips_obese">
+        <item>Consult a healthcare professional for a personalised plan.</item>
+        <item>Start with low-impact exercises like walking or swimming.</item>
+        <item>Avoid fried foods and high-calorie beverages.</item>
+        <item>Set small, realistic goals and monitor progress weekly.</item>
+    </string-array>
 </resources>
