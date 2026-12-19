@@ -3,9 +3,39 @@
     <string name="tab_calculator">Calculator</string>
     <string name="tab_tips">Tips</string>
     <string name="tab_about">About</string>
-
-    <!-- Placeholder texts for Day 1 -->
     <string name="title_calculator_screen">Calculator Screen</string>
     <string name="title_tips_screen">Tips Screen</string>
     <string name="title_about_screen">About Screen</string>
+
+    <!-- Calculator Form Labels & Hints -->
+    <string name="label_name">Full Name</string>
+    <string name="hint_name">Enter your full name</string>
+    <string name="label_age">Age (years)</string>
+    <string name="hint_age">Enter age (5 - 100)</string>
+    <string name="label_gender">Gender</string>
+    <string name="radio_male">Male</string>
+    <string name="radio_female">Female</string>
+    <string name="label_height">Height (cm)</string>
+    <string name="hint_height">Enter height in cm (50 - 250)</string>
+    <string name="label_weight">Weight (kg)</string>
+    <string name="hint_weight">Enter weight in kg (10 - 300)</string>
+    <string name="label_activity">Activity Level</string>
+    <string name="btn_calculate">Calculate BMI</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Validation Errors -->
+    <string name="err_name">Enter at least 3 letters</string>
+    <string name="err_age">Age must be 5 to 100</string>
+    <string name="err_gender">Please select gender</string>
+    <string name="err_height">Height must be 50 to 250 cm</string>
+    <string name="err_weight">Weight must be 10 to 300 kg</string>
+
+    <!-- Result Screen Labels -->
+    <string name="title_result">Your BMI Result</string>
+    <string name="label_bmi_value">BMI Score</string>
+    <string name="label_healthy_range">Healthy Weight Range</string>
+    <string name="label_water_intake">Daily Water Intake</string>
+    <string name="btn_health_tips">Health Tips</string>
+    <string name="btn_share_result">Share Result</string>
+    <string name="btn_recalculate">Recalculate</string>
 </resources>

@@ -31,7 +31,7 @@ public class MainActivity extends AppCompatActivity {
         Fragment selected = null;
 
         if (menuId == R.id.nav_calculator) {
-            selected = new CalculatorFragment();
+            selected = new com.ToobaShahid.fittrack.CalculatorFragment();
         } else if (menuId == R.id.nav_tips) {
             selected = new TipsFragment();
         } else if (menuId == R.id.nav_about) {
