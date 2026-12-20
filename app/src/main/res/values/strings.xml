@@ -47,4 +47,16 @@
     <string name="about_disclaimer">Disclaimer: This app is for educational purposes only and is not a medical diagnosis. Consult a doctor for medical advice.</string>
     <string name="btn_who">Open WHO BMI Page</string>
     <string name="btn_emergency">Call 1122 (Emergency)</string>
+
+    <!-- Menu & Dialog -->
+    <string name="menu_reset">Reset Form</string>
+    <string name="menu_water_reminder">Water Reminder</string>
+    <string name="menu_about">About App</string>
+    <string name="dialog_reset_title">Reset Form</string>
+    <string name="dialog_reset_msg">Are you sure you want to clear all entered data?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="about_dialog_msg">FitTrack v1.0\nDeveloped by Tooba Shahid\n\nFor educational purposes only.</string>
+    <string name="water_notif_title">Water Reminder</string>
+    <string name="water_notif_text">Time to drink a glass of water, %1$s!</string>
 </resources>
